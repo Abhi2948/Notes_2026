@@ -1,0 +1,51 @@
+# Created on 2025-08-28T08:03:18.654
+org.testng.TestNGException: 
+Cannot instantiate class abhishekpateriya.TestComponents.Listeners
+	at org.testng.internal.objects.InstanceCreator.newInstance(InstanceCreator.java:43)
+	at org.testng.internal.objects.InstanceCreator.newInstance(InstanceCreator.java:61)
+	at org.testng.ITestObjectFactory.newInstance(ITestObjectFactory.java:10)
+	at org.testng.internal.objects.SimpleObjectDispenser.dispense(SimpleObjectDispenser.java:61)
+	at org.testng.internal.objects.GuiceBasedObjectDispenser.dispenseObject(GuiceBasedObjectDispenser.java:41)
+	at org.testng.internal.objects.GuiceBasedObjectDispenser.dispense(GuiceBasedObjectDispenser.java:31)
+	at org.testng.TestNG.addListeners(TestNG.java:1012)
+	at org.testng.TestNG.initializeConfiguration(TestNG.java:970)
+	at org.testng.TestNG.initializeEverything(TestNG.java:1060)
+	at org.testng.TestNG.run(TestNG.java:1071)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:283)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:75)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:120)
+	at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:379)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:340)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:125)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:413)
+Caused by: java.lang.reflect.InvocationTargetException
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.testng.internal.objects.InstanceCreator.newInstance(InstanceCreator.java:40)
+	... 16 more
+Caused by: java.lang.Error: Unresolved compilation problems: 
+	The import com.aventstack cannot be resolved
+	The import com.aventstack cannot be resolved
+	The import com.aventstack cannot be resolved
+	ExtentTest cannot be resolved to a type
+	ExtentReports cannot be resolved to a type
+	The method getReportObject() from the type ExtentReporterNG refers to the missing type ExtentReports
+	ExtentTest cannot be resolved to a type
+	ExtentTest cannot be resolved to a type
+	ExtentTest cannot be resolved to a type
+	ExtentReports cannot be resolved to a type
+	ExtentTest cannot be resolved to a type
+	ExtentTest cannot be resolved to a type
+	ExtentTest cannot be resolved to a type
+	Status cannot be resolved to a variable
+	ExtentTest cannot be resolved to a type
+	ExtentTest cannot be resolved to a type
+	ExtentReports cannot be resolved to a type
+
+	at abhishekpateriya.TestComponents.Listeners.<init>(Listeners.java:10)
+	... 22 more
+
+
